@@ -12,7 +12,7 @@ public class Selenium {
         driver.get("https://www.google.com");
 
         System.out.println(driver.getTitle());
-
+    //driver close
         driver.quit();
     }
 }
